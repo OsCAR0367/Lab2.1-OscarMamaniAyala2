@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/Program.cs">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/Program.cs" />
+              <option name="originalContent" value="var builder = WebApplication.CreateBuilder(args);&#10;&#10;// Add services to the container.&#10;builder.Services.AddControllersWithViews();&#10;&#10;var app = builder.Build();&#10;&#10;// Configure the HTTP request pipeline.&#10;if (!app.Environment.IsDevelopment())&#10;{&#10;    app.UseExceptionHandler(&quot;/Home/Error&quot;);&#10;    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.&#10;    app.UseHsts();&#10;}&#10;&#10;app.UseHttpsRedirection();&#10;app.UseRouting();&#10;&#10;app.UseAuthorization();&#10;&#10;app.MapStaticAssets();&#10;&#10;app.MapControllerRoute(&#10;        name: &quot;default&quot;,&#10;        pattern: &quot;{controller=Home}/{action=Index}/{id?}&quot;)&#10;    .WithStaticAssets();&#10;&#10;&#10;app.Run();" />
+              <option name="updatedContent" value="var builder = WebApplication.CreateBuilder(args);&#13;&#10;&#13;&#10;// Add services to the container.&#13;&#10;builder.Services.AddControllersWithViews();&#13;&#10;builder.Services.AddControllers();&#13;&#10;&#13;&#10;// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle&#13;&#10;builder.Services.AddEndpointsApiExplorer();&#13;&#10;builder.Services.AddSwaggerGen();&#13;&#10;&#13;&#10;var app = builder.Build();&#13;&#10;&#13;&#10;// Configure the HTTP request pipeline.&#13;&#10;if (!app.Environment.IsDevelopment())&#13;&#10;{&#13;&#10;    app.UseExceptionHandler(&quot;/Home/Error&quot;);&#13;&#10;    // The default HSTS value is 30 days. You may want to change this for production scenarios, see https://aka.ms/aspnetcore-hsts.&#13;&#10;    app.UseHsts();&#13;&#10;}&#13;&#10;else&#13;&#10;{&#13;&#10;    app.UseSwagger();&#13;&#10;    app.UseSwaggerUI();&#13;&#10;}&#13;&#10;&#13;&#10;app.UseHttpsRedirection();&#13;&#10;app.UseRouting();&#13;&#10;&#13;&#10;app.UseAuthorization();&#13;&#10;&#13;&#10;app.MapStaticAssets();&#13;&#10;&#13;&#10;app.MapControllerRoute(&#13;&#10;        name: &quot;default&quot;,&#13;&#10;        pattern: &quot;{controller=Home}/{action=Index}/{id?}&quot;)&#13;&#10;    .WithStaticAssets();&#13;&#10;&#13;&#10;app.MapControllers();&#13;&#10;&#13;&#10;app.Run();" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
